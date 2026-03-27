@@ -7,20 +7,145 @@
 			content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
 		/>
 
-		<title>reveal.js</title>
+		<title>Harp Seals | by Agnes Shi</title>
 
 		<link rel="stylesheet" href="dist/reset.css" />
 		<link rel="stylesheet" href="dist/reveal.css" />
-		<link rel="stylesheet" href="dist/theme/black.css" />
+		<link rel="stylesheet" href="dist/theme/moon.css" /> <!-- Changed theme to moon -->
 
 		<!-- Theme used for syntax highlighted code -->
 		<link rel="stylesheet" href="dist/plugin/highlight/monokai.css" />
+		<style>
+			/* Custom styling to make the presentation pop */
+			.reveal h1, .reveal h2, .reveal h3 {
+				text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+			}
+			.author-name {
+				font-size: 1.2em;
+				color: #a8d8ea;
+				font-style: italic;
+			}
+			.slide-bg-overlay {
+				background: rgba(0, 0, 0, 0.4);
+				padding: 20px;
+				border-radius: 15px;
+			}
+			.seal-image {
+				border-radius: 10px;
+				box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+			}
+		</style>
 	</head>
 	<body>
 		<div class="reveal">
 			<div class="slides">
-				<section>Slide 1</section>
-				<section>Slide 2</section>
+				<!-- Slide 1: Title -->
+				<section data-background="harp_seal_pup.png">
+					<div class="slide-bg-overlay">
+						<h2 style="color: #feca57; text-transform: none;">Welcome to my presentation!</h2>
+						<h1 style="color: #4bc0c8; font-size: 2.2em; text-transform: none;">All About Harp Seals 🦭</h1>
+						<p style="color: #4bc0c8; font-size: 1.2em;">The cutest babies in the Arctic!</p>
+						<br/>
+						<p class="author-name" style="font-size: 1.5em; color: #fff;">By Agnes Shi</p>
+					</div>
+				</section>
+
+				<!-- Slide 2: Table of Contents -->
+				<section data-transition="slide" data-background-color="#1c2541">
+					<h2 style="color: #ff9ff3; text-transform: none;">What Are We Learning? 🤔</h2>
+					<div class="slide-bg-overlay" style="display: flex; justify-content: center;">
+						<ul style="font-size: 1.2em; line-height: 1.6; text-align: left; list-style-type: none;">
+							<li>1️⃣ Who is the Harp Seal?</li>
+							<li>2️⃣ The Freezing North ❄️</li>
+							<li>3️⃣ Life on the Ice 🧊</li>
+							<li>4️⃣ The Magic Coat Trick 🧥</li>
+							<li>5️⃣ Mama's Super Sniffer 🔍</li>
+							<li>6️⃣ An Ancient Friend 📜</li>
+						</ul>
+					</div>
+				</section>
+
+				<!-- Slide 3: Intro -->
+				<section data-background="harp_seal_swimming.png">
+					<div class="slide-bg-overlay">
+						<h2 style="color: #feca57; text-transform: none;">1. Who is the Harp Seal?</h2>
+						<div style="font-size: 0.9em; text-align: left; color: #ffffff; text-shadow: 1px 1px 4px #000; font-weight: bold; line-height: 1.5;">
+							<p>Harp seals are incredible animals that live in the ocean! 🌊</p>
+							<ul style="line-height: 1.4; padding-left: 1.5em;">
+								<li><strong>Age:</strong> They can live to be 30 years old!</li>
+								<li><strong>Home:</strong> They live where it's super duper cold.</li>
+								<li><strong>Food:</strong> They love to gobble up fish and tiny crabs! 🦀🐟</li>
+							</ul>
+						</div>
+					</div>
+				</section>
+
+				<!-- Slide 4: Arctic -->
+				<section data-background="freezing_north_bg.png">
+					<div class="slide-bg-overlay">
+						<h2 style="color: #00d2d3; text-transform: none;">2. The Freezing North ❄️</h2>
+						<h3 style="color: #4bc0c8; text-transform: none;">Why live in the Arctic?</h3>
+						<div style="font-size: 0.9em; color: #ffffff; text-shadow: 1px 1px 4px #000; font-weight: bold; line-height: 1.5;">
+							<p>Brrr! The Arctic is too cold for us, but perfectly cozy for them.</p>
+							<p>Under their skin, they have a bouncy layer of fat called <strong>blubber</strong>. It acts like wearing the warmest winter jacket in the world! 🧥 Plus, the cold water has all their favorite snacks.</p>
+						</div>
+					</div>
+				</section>
+
+				<!-- Slide 5: Ice -->
+				<section data-background="life_on_ice_bg.jpg">
+					<div class="slide-bg-overlay">
+						<h2 style="color: #48dbfb; text-transform: none;">3. Life on the Ice 🧊</h2>
+						<h3 style="color: #4bc0c8; text-transform: none;">Why not just swim all day?</h3>
+						<div style="font-size: 0.9em; color: #ffffff; text-shadow: 1px 1px 4px #000; font-weight: bold; line-height: 1.5;">
+							<p>Seals are great swimmers, but the ocean is full of hungry orcas! 🐋</p>
+							<p>So, mama seals jump out onto big floating chunks of ice to safely give birth to their babies. The ice is basically a giant playground and nursery!</p>
+						</div>
+					</div>
+				</section>
+
+				<!-- Slide 6: Magic Coat -->
+				<section data-background="magic_coat_bg.jpg">
+					<div class="slide-bg-overlay">
+						<h2 style="color: #c8d6e5; text-transform: none;">4. The Magic Coat Trick 🧥</h2>
+						<h3 style="color: #4bc0c8; text-transform: none;">Why do they change color?</h3>
+						<div style="font-size: 0.85em; color: #ffffff; text-shadow: 1px 1px 4px #000; font-weight: bold; line-height: 1.5;">
+							<p>When baby seals are born, they wear a fluffy, bright white coat to hide in the snow from hungry polar bears! 🐻‍❄️</p>
+							<p>When they grow up, they shed their fluff for a sleek silver coat with a dark spot shaped like a harp musical instrument. This helps them hide better in the dark ocean water!</p>
+						</div>
+					</div>
+				</section>
+
+				<!-- Slide 7: Finding Baby -->
+				<section data-background="super_sniffer_bg.png">
+					<div class="slide-bg-overlay">
+						<h2 style="color: #ff9ff3; text-transform: none;">5. Mama's Super Sniffer 🔍</h2>
+						<h3 style="color: #4bc0c8; text-transform: none;">How do moms find their babies?</h3>
+						<div style="font-size: 0.9em; color: #ffffff; text-shadow: 1px 1px 4px #000; font-weight: bold; line-height: 1.5;">
+							<p>Imagine a giant icy playground filled with thousands of identical white babies crying loudly!</p>
+							<p>How does mama seal find her own baby? She uses superpowers! She remembers her baby's special singing voice, and she uses her nose to sniff out her baby's unique smell! 👃</p>
+						</div>
+					</div>
+				</section>
+
+				<!-- Slide 8: Discovery -->
+				<section data-background="ancient_friend_bg.png">
+					<div class="slide-bg-overlay">
+						<h2 style="color: #48edcb; text-transform: none;">6. An Ancient Friend 📜</h2>
+						<div style="font-size: 0.9em; color: #ffffff; text-shadow: 1px 1px 4px #000; font-weight: bold; line-height: 1.5;">
+							<p>People who live in the freezing Arctic Native tribes have known about these amazing animals for thousands of years!</p>
+							<p>Long ago in the 1700s, scientists named them <em>"Pagophilus"</em>. That is a funny Greek word that actually means <strong>"Ice Lover"!</strong> ❤️🧊</p>
+						</div>
+					</div>
+				</section>
+
+				<!-- Slide 9: Conclusion -->
+				<section data-transition="zoom" data-background-color="#0b132b">
+					<h2 style="color: #feca57; text-transform: none;">Thank You! ✨</h2>
+					<p>I hope you enjoyed learning about the amazing Harp Seal!</p>
+					<br/>
+					<p style="font-size: 0.8em; color: #6fffe9;">Made with ❤️ by Agnes Shi</p>
+				</section>
 			</div>
 		</div>
 
